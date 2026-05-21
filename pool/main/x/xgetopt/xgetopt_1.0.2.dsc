@@ -2,15 +2,15 @@ Format: 3.0 (native)
 Source: xgetopt
 Binary: xgetopt-dev
 Architecture: all
-Version: 1.0.1
+Version: 1.0.2
 Maintainer: rail5 <andrew@rail5.org>
 Standards-Version: 3.9.3
 Build-Depends: debhelper (>= 10.0.0)
 Package-List:
  xgetopt-dev deb utils optional arch=all
 Checksums-Sha1:
- 966ff9e16329ef95c5499ecc81385320e12abdb3 21736 xgetopt_1.0.1.tar.xz
+ 9095d396e9d2611c1a8fe36c95ee19a49db06e24 21924 xgetopt_1.0.2.tar.xz
 Checksums-Sha256:
- 12058fed1d1dc429694027eeeb666684e9e8ed5445002c62f0f0fe7ffef6495e 21736 xgetopt_1.0.1.tar.xz
+ 21da94c888f49c55a436dd94966971396fc909d1900746f1bbbbfd55bb95206e 21924 xgetopt_1.0.2.tar.xz
 Files:
- 0e4f52780db35178d7d7a3176074bb46 21736 xgetopt_1.0.1.tar.xz
+ 97e1eab4bc3415510cfd9659b97f4ff2 21924 xgetopt_1.0.2.tar.xz

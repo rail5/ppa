@@ -154,17 +154,17 @@ Description: Text editor for very large files
 
 Package: xgetopt-dev
 Source: xgetopt
-Version: 1.0.1
+Version: 1.0.2
 Architecture: all
 Maintainer: rail5 <andrew@rail5.org>
-Installed-Size: 39
+Installed-Size: 40
 Priority: optional
 Section: utils
-Filename: pool/main/x/xgetopt/xgetopt-dev_1.0.1_all.deb
-Size: 10576
-SHA256: 64e414f8f633b9f9d80f95ad633392486ea54e07556ec4d60e4c75b39f5aadc9
-SHA1: 56f0b505f1e230ac5267d844aef5e362d0de5997
-MD5sum: e3aff7e318246f192563fb3eafbdf080
+Filename: pool/main/x/xgetopt/xgetopt-dev_1.0.2_all.deb
+Size: 10740
+SHA256: 4669077f8de1b8de7ba59829152857db11c88ab60314448475ca2572af23ca90
+SHA1: 0b01e329d5230b3c6fc18a3f600411358caf7a09
+MD5sum: cb8854e6a706149aa5b1c59320e92fe4
 Description: Simple, header-only, constexpr-first C++20 command-line option parser
  XGetOpt is a lightweight, header-only C++20 library for parsing command-line
  options.
