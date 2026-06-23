@@ -7,11 +7,11 @@ This repository contains the following packages for **amd64** and **arm64** arch
 | [bpp](https://github.com/rail5/bashpp)                        | [Bash++: The Bourne-Again Shell with classes](https://bpp.sh)         |
 | [bpp-lsp](https://github.com/rail5/bashpp)                    | Bash++ Language Server                                                |
 | [autobuild](https://github.com/rail5/autobuild)               | Automatically builds & distributes Debian packages                    |
-| [autobuild-web](https://github.com/rail5/autobuild)           | A web front-end for autobuild                                         |
-| [polonius](https://github.com/rail5/polonius)                 | A text editor for very large files                                    |
+| [autobuild-web](https://github.com/rail5/autobuild)           | Web front-end for autobuild                                           |
+| [polonius](https://github.com/rail5/polonius)                 | Text editor for very large files                                      |
 | [xgetopt-dev](https://github.com/rail5/xgetopt)               | Header-only C++20 library for parsing command-line options.           |
-| [liesel](https://github.com/rail5/liesel)                     | Converts PDFs to booklets *(terminal)*                                |
 | [bookthief](https://github.com/rail5/bookthief)               | Converts PDFs to booklets *(GUI)*                                     |
+| [liesel](https://github.com/rail5/bookthief)                  | Converts PDFs to booklets *(terminal)*                                |
 
 You can configure Debian to use this repository as follows:
 
