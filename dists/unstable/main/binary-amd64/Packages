@@ -50,20 +50,20 @@ Description: GUI Front-end for Liesel
  in "pamphlet" style
 
 Package: bpp
-Version: 0.8.11
+Version: 0.8.12
 Architecture: amd64
 Maintainer: rail5 <andrew@rail5.org>
-Installed-Size: 1590
+Installed-Size: 1592
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libstd-bpp
 Recommends: bpp-lsp
 Homepage: https://bpp.sh
 Priority: optional
 Section: utils
-Filename: pool/main/b/bpp/bpp_0.8.11_amd64.deb
-Size: 452512
-SHA256: 4735b8d30b5e0a7816746f7328f3793732cf7c2395adac285f2af29bf422a4b3
-SHA1: 58ce22d716812552643864662bbc0e9f607c3fd1
-MD5sum: c680dfd3d6649273548047d761f8e143
+Filename: pool/main/b/bpp/bpp_0.8.12_amd64.deb
+Size: 453664
+SHA256: d071b907cde266868c1661662ce0dd564b31fa45ad221319a3e2c87f07ec5344
+SHA1: b86f2e8e0faede00caa86e2147fab6018b0cb38f
+MD5sum: 0ed14aaa43c45f4815b05695b5a5c440
 Description: Bash++: Bash with classes
  Bash++ is a superset of Bash which adds support for object orientation
  .
@@ -71,20 +71,20 @@ Description: Bash++: Bash with classes
 
 Package: bpp-lsp
 Source: bpp
-Version: 0.8.11
+Version: 0.8.12
 Architecture: amd64
 Maintainer: rail5 <andrew@rail5.org>
-Installed-Size: 2614
+Installed-Size: 2603
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libstd-bpp
 Recommends: bpp
 Homepage: https://bpp.sh
 Priority: optional
 Section: utils
-Filename: pool/main/b/bpp/bpp-lsp_0.8.11_amd64.deb
-Size: 767948
-SHA256: 4eeca6c6369cb8b4607867dae28bf9924c40e3fe39ee55f22f967901b8ff0171
-SHA1: 962be4a3a1c6ecc75e8bc56e3e8fe8f6c8624fea
-MD5sum: ea3e72208c1f586c35336a3755763676
+Filename: pool/main/b/bpp/bpp-lsp_0.8.12_amd64.deb
+Size: 767808
+SHA256: 7da1de97a88471b49d2edb503ff57c723fb710c6af322bad77d41378d34c8259
+SHA1: d16be1175ea669f0d51e29ad0026c5d13aac0a5f
+MD5sum: 38903615995df776712803ab5211818b
 Description: Bash++ language server
  The Bash++ language server provides support for Bash++ files.
  It includes features such as code completion, diagnostics, and more.
@@ -141,18 +141,18 @@ Description: Liesel C ABI shared library
 
 Package: libstd-bpp
 Source: bpp
-Version: 0.8.11
+Version: 0.8.12
 Architecture: all
 Maintainer: rail5 <andrew@rail5.org>
 Installed-Size: 295
 Homepage: https://bpp.sh
 Priority: optional
 Section: utils
-Filename: pool/main/b/bpp/libstd-bpp_0.8.11_all.deb
-Size: 32788
-SHA256: 24cebe497cdd743aec1f6f4bc52cf08870280cf26b059a9fe38e0afc8de7170f
-SHA1: 94f85d7d0bcbd4286bd9390e40e29774a20cf390
-MD5sum: 14b7c26dd5f375a8514ced9f98a70c1d
+Filename: pool/main/b/bpp/libstd-bpp_0.8.12_all.deb
+Size: 33952
+SHA256: 61cea85c00f83bff37f7e4eeac3041aae180bb32c361e355ca5afbdd750e6c4f
+SHA1: 5067c458db0e20e05536c3b9531f4de225a2bb06
+MD5sum: 17418b68f01757d4fe1e370855a4f3a2
 Description: Standard library for Bash++
  The standard library for Bash++ (common data structures and algorithms)
  .
