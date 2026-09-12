@@ -10,8 +10,9 @@ This repository contains the following packages for **amd64** and **arm64** arch
 | [autobuild-web](https://github.com/rail5/autobuild)           | Web front-end for autobuild                                           |
 | [polonius](https://github.com/rail5/polonius)                 | Text editor for very large files                                      |
 | [xgetopt-dev](https://github.com/rail5/xgetopt)               | Header-only C++20 library for parsing command-line options.           |
-| [bookthief](https://github.com/rail5/bookthief)               | Converts PDFs to booklets *(GUI)*                                     |
-| [liesel](https://github.com/rail5/bookthief)                  | Converts PDFs to booklets *(terminal)*                                |
+| [bookthief](https://github.com/rail5/bookthief)               | Convert PDFs to booklets *(GUI)*                                      |
+| [liesel](https://github.com/rail5/bookthief)                  | Convert PDFs to booklets *(terminal)*                                 |
+| [shellwatch](https://github.com/rail5/shellwatch)             | Watch variables and their values throughout shell script execution    |
 
 You can configure Debian to use this repository as follows:
 
