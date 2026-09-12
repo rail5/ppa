@@ -204,6 +204,24 @@ Description: Text editor for very large files
  .
  This package contains the polonius binary and its dependencies.
 
+Package: shellwatch
+Version: 0.12
+Architecture: amd64
+Maintainer: rail5 <andrew@rail5.org>
+Installed-Size: 191
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), libwxbase3.2-1t64 (>= 3.2.8+dfsg), libwxgtk3.2-1t64 (>= 3.2.8+dfsg)
+Homepage: https://github.com/rail5/shellwatch
+Priority: optional
+Section: utils
+Filename: pool/main/s/shellwatch/shellwatch_0.12_amd64.deb
+Size: 49996
+SHA256: 71687718a0c3e1814c6406ae1a60b72ae4036cafe6b352805219f1ddf893bef6
+SHA1: e42b425ac3196b9b2a583da246b3e5c54c66df80
+MD5sum: ed75b324b4898952502a5b54e4ae2f16
+Description: Step shell scripts and keep watch on variable assignments
+ Shellwatch keeps track of variable assignments throughout the execution of a
+ given script
+
 Package: xgetopt-dev
 Source: xgetopt
 Version: 1.1.1
