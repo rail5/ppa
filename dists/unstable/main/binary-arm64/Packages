@@ -95,6 +95,29 @@ Description: Bash++ language server
  It does not include the Visual Studio Code extension, which is
  available separately.
 
+Package: gxgetopt-dev
+Source: gxgetopt
+Version: 0.9.0
+Architecture: all
+Maintainer: rail5 <andrew@rail5.org>
+Installed-Size: 58
+Homepage: https://github.com/rail5/gxgetopt
+Priority: optional
+Section: utils
+Filename: pool/main/g/gxgetopt/gxgetopt-dev_0.9.0_all.deb
+Size: 12612
+SHA256: f0753fe8726ab526002e174524a2974ac777369f0e8cd76e6df748891b00a377
+SHA1: 23700bcc3479e209f7d5dde67ddf1598cc522d1a
+MD5sum: 959083f52ad7596f20de892d643cf9d8
+Description: Header-only, compile-time-configured C++20 CLI option parser
+ GXGetOpt is a C++20, header-only, platform-agnostic, compile-time-configured
+ command-line option parser
+ .
+ The default configuration parses like getopt_long, but the parser can be
+ configured to parse exotic grammars, for example DOS-style options, or grammars
+ like that in GCC's flag configuration (where 'no-' prefixes are used to negate
+ options), or even more exotic grammars.
+
 Package: libstd-bpp
 Source: bpp
 Version: 0.8.12
