@@ -222,23 +222,3 @@ Description: Step shell scripts and keep watch on variable assignments
  Shellwatch keeps track of variable assignments throughout the execution of a
  given script
 
-Package: xgetopt-dev
-Source: xgetopt
-Version: 1.1.1
-Architecture: all
-Maintainer: rail5 <andrew@rail5.org>
-Installed-Size: 40
-Priority: optional
-Section: utils
-Filename: pool/main/x/xgetopt/xgetopt-dev_1.1.1_all.deb
-Size: 10820
-SHA256: 79d6f8380f6b5b9da66945ea435817f7bb277cb141020f8220f1ab3ca768c395
-SHA1: 199c7baba766100706bc9c2f285142eaf8ccb3a6
-MD5sum: 342dc44420b81dfc3a24749dc4f2441b
-Description: Simple, header-only, constexpr-first C++20 command-line option parser
- XGetOpt is a lightweight, header-only C++20 library for parsing command-line
- options.
- .
- It supports both short and long options, optional and required arguments, and
- generates help messages at compile time.
-

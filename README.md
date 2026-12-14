@@ -8,7 +8,7 @@ This repository contains the following packages for **amd64** and **arm64** arch
 | [bpp-lsp](https://github.com/rail5/bashpp)                    | Bash++ Language Server                                                |
 | [autobuild](https://github.com/rail5/autobuild)               | Automatically builds & distributes Debian packages                    |
 | [autobuild-web](https://github.com/rail5/autobuild)           | Web front-end for autobuild                                           |
-| [xgetopt-dev](https://github.com/rail5/xgetopt)               | Header-only C++20 library for parsing command-line options.           |
+| [gxgetopt-dev](https://github.com/rail5/gxgetopt)             | C++20 header-only, compile-time configured CLI option parsing library |
 | [bookthief](https://github.com/rail5/bookthief)               | Convert PDFs to booklets *(GUI)*                                      |
 | [liesel](https://github.com/rail5/bookthief)                  | Convert PDFs to booklets *(terminal)*                                 |
 | [shellwatch](https://github.com/rail5/shellwatch)             | Watch variables and their values throughout shell script execution    |
