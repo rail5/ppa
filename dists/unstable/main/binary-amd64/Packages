@@ -97,18 +97,18 @@ Description: Bash++ language server
 
 Package: gxgetopt-dev
 Source: gxgetopt
-Version: 0.9.0
+Version: 0.9.1
 Architecture: all
 Maintainer: rail5 <andrew@rail5.org>
-Installed-Size: 58
+Installed-Size: 60
 Homepage: https://github.com/rail5/gxgetopt
 Priority: optional
 Section: utils
-Filename: pool/main/g/gxgetopt/gxgetopt-dev_0.9.0_all.deb
-Size: 12612
-SHA256: f0753fe8726ab526002e174524a2974ac777369f0e8cd76e6df748891b00a377
-SHA1: 23700bcc3479e209f7d5dde67ddf1598cc522d1a
-MD5sum: 959083f52ad7596f20de892d643cf9d8
+Filename: pool/main/g/gxgetopt/gxgetopt-dev_0.9.1_all.deb
+Size: 13472
+SHA256: 68c081f140b6a7eaf19e77c941213d390ae125f576faba4f7d14b3f282dd45e6
+SHA1: 6c6a9e6e618fb2e22e9a276e15c51730f9a62663
+MD5sum: dfa5a0ba9885305eeb6475e8001f4b77
 Description: Header-only, compile-time-configured C++20 CLI option parser
  GXGetOpt is a C++20, header-only, platform-agnostic, compile-time-configured
  command-line option parser
